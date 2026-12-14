@@ -1,0 +1,10 @@
+# Binarios compilados
+proyecto_estadistica
+proyecto_estadistica.exe
+*.o
+*.out
+
+# Archivos generados en tiempo de ejecucion
+datos_estadistica.csv
+*.png
+__pycache__/
